@@ -1,0 +1,80 @@
+/* === custom style 7 === */
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+
+/* === custom style 9 === */
+html.di-cover-lock,html.di-cover-lock body{overflow:hidden!important;overscroll-behavior:none}
+
+/* === custom style 10 === */
+.motionSection{position:relative!important;--di-w:100vw;--di-h:100vh}
+.motionSection .e-con:not(.kolomPertama){position:static!important}
+.motionSection .kolomPertama{--di-s:max(var(--di-w) / 1080, var(--di-h) / 1920);position:absolute!important;z-index:1;left:50%;top:calc(50% + (872 - 960) * var(--di-s));width:calc(502 * var(--di-s));max-width:none;transform:translate(-50%, -50%)}
+.motionSection .kolomPertama .elementor-widget-di-lottie{margin-top:calc(45.5 * var(--di-s))!important}
+.motionSection .kolomPertama .elementor-widget-di-lottie > .elementor-widget-container{margin:0!important}
+.motionSection .kolomPertama .di-lottie-anim{width:calc(91 * var(--di-s))!important;height:calc(91 * var(--di-s))!important}
+.motionSection .di-nm-title .elementor-heading-title{font-size:calc(36.4 * var(--di-s))!important}
+.motionSection .di-nm-name .elementor-heading-title{font-size:calc(109.2 * var(--di-s))!important}
+.motionSection .di-nm-amp .elementor-heading-title{font-size:calc(81.9 * var(--di-s))!important}
+.motionSection .di-nm-date .elementor-heading-title{font-size:calc(40.9 * var(--di-s))!important}
+
+/* === custom style 11 === */
+/* Adds spacing between items inside the wrapper */
+  .wrapper-acara {
+    gap: 30px !important; 
+  }
+
+  /* Optional: Make the gap smaller on mobile screens */
+  @media (max-width: 767px) {
+    .wrapper-acara {
+      gap: 30px !important;
+    }
+  }
+
+/* === custom style 12 === */
+.reveal{
+  position: relative;
+  transform: translateY(6rem) scale(0.93);
+  opacity: 0;
+  transition: 1s all ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.reveal.active{
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* === custom style 13 === */
+.revealin{
+  position: relative;
+  transform: translateZ(6rem) scale(0.93);
+  opacity: 0;
+  transition: 2s all ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.revealin.active{
+  transform: translatez(0);
+  opacity: 1;
+}
+
+/* GitHub Pages clean fallbacks */
+.di-bank-logo { height: 24px; width: auto; border-radius: 4px; }
