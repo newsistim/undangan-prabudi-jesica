@@ -1,0 +1,394 @@
+/* === custom style 7 === */
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+
+/* === custom style 9 === */
+html.di-cover-lock,html.di-cover-lock body{overflow:hidden!important;overscroll-behavior:none}
+
+/* === custom style 10 === */
+.motionSection{position:relative!important;--di-w:100vw;--di-h:100vh}
+.motionSection .e-con:not(.kolomPertama){position:static!important}
+.motionSection .kolomPertama{--di-s:max(var(--di-w) / 1080, var(--di-h) / 1920);position:absolute!important;z-index:1;left:50%;top:calc(50% + (872 - 960) * var(--di-s));width:calc(502 * var(--di-s));max-width:none;transform:translate(-50%, -50%)}
+.motionSection .kolomPertama .elementor-widget-di-lottie{margin-top:calc(45.5 * var(--di-s))!important}
+.motionSection .kolomPertama .elementor-widget-di-lottie > .elementor-widget-container{margin:0!important}
+.motionSection .kolomPertama .di-lottie-anim{width:calc(91 * var(--di-s))!important;height:calc(91 * var(--di-s))!important}
+.motionSection .di-nm-title .elementor-heading-title{font-size:calc(36.4 * var(--di-s))!important}
+.motionSection .di-nm-name .elementor-heading-title{font-size:calc(109.2 * var(--di-s))!important}
+.motionSection .di-nm-amp .elementor-heading-title{font-size:calc(81.9 * var(--di-s))!important}
+.motionSection .di-nm-date .elementor-heading-title{font-size:calc(40.9 * var(--di-s))!important}
+
+/* === custom style 11 === */
+/* Adds spacing between items inside the wrapper */
+  .wrapper-acara {
+    gap: 30px !important; 
+  }
+
+  /* Optional: Make the gap smaller on mobile screens */
+  @media (max-width: 767px) {
+    .wrapper-acara {
+      gap: 30px !important;
+    }
+  }
+
+/* === custom style 12 === */
+.reveal{
+  position: relative;
+  transform: translateY(6rem) scale(0.93);
+  opacity: 0;
+  transition: 1s all ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.reveal.active{
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* === custom style 13 === */
+.revealin{
+  position: relative;
+  transform: translateZ(6rem) scale(0.93);
+  opacity: 0;
+  transition: 2s all ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.revealin.active{
+  transform: translatez(0);
+  opacity: 1;
+}
+
+/* GitHub Pages clean fallbacks */
+.di-bank-logo { height: 24px; width: auto; border-radius: 4px; }
+
+/* === GitHub Pages CSS Safety Overrides & Flexbox Icon Fixes === */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #2b1d14;
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+.elementor-invisible { visibility: visible !important; opacity: 1 !important; }
+.reveal { opacity: 1 !important; transform: none !important; }
+
+/* Constrain ALL Elementor inline SVG icons (fixes oversized envelope/pin/gift/IG/WA icons) */
+.e-font-icon-svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  max-width: 100%;
+  max-height: 100%;
+  fill: currentColor;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+/* Flexbox button wrapper (Buka Undangan, Google Map, Live Stream, IG) */
+.elementor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.elementor-button-content-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.elementor-button-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+.elementor-button-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: currentColor;
+}
+.elementor-button-text {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* Section icons (Map marker & Gift box) */
+.elementor-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.elementor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.elementor-widget-icon .elementor-icon svg {
+  width: 34px !important;
+  height: 34px !important;
+  fill: currentColor;
+}
+
+/* Social icons (Footer WhatsApp & Instagram) */
+.elementor-social-icons-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.elementor-grid-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.elementor-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+.elementor-social-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: currentColor;
+}
+
+/* Floating Audio Button */
+.di-audio {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+}
+.di-audio-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(107, 63, 34, 0.9);
+  color: #fff;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+.di-audio-toggle svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: currentColor;
+}
+.di-audio-icon--pause { display: none; }
+.di-audio.is-playing .di-audio-icon--play { display: none; }
+.di-audio.is-playing .di-audio-icon--pause { display: inline-flex; }
+
+/* Love Gift Bank Cards & Kirim Kado (Flexbox) */
+.di-bank {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.di-bank-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.di-bank-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.di-bank-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.di-bank-logo {
+  height: 24px;
+  width: auto;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.di-bank-copy,
+.di-gift-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.di-bank-copy svg,
+.di-gift-copy svg {
+  width: 15px !important;
+  height: 15px !important;
+  flex-shrink: 0;
+}
+.di-bank-done-icon,
+.di-gift-done-icon {
+  display: none;
+}
+.di-gift-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.di-gift-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.di-gift-icon svg {
+  width: 30px !important;
+  height: 30px !important;
+  fill: currentColor;
+}
+
+/* Countdown Timer Flexbox */
+.di-countdown-items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.di-countdown-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Gallery Flex Track */
+.di-gallery-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px 0 8px;
+  -webkit-overflow-scrolling: touch;
+}
+.di-gallery-slide {
+  flex: 0 0 78%;
+  scroll-snap-align: center;
+}
+.di-gallery-img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+/* RSVP & Wishes Layout Helpers */
+.di-rsvp-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.di-rsvp-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.di-wishes-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.di-site-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.di-site-logo-img {
+  max-width: 160px;
+  height: auto;
+}
+.emoji {
+  width: 1em !important;
+  height: 1em !important;
+  display: inline-block;
+  vertical-align: -0.1em;
+}
+.elementor-screen-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Fix oversized Lottie scroll-down indicator */
+.di-lottie {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 8px auto 0;
+}
+.di-lottie-anim {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 36px !important;
+  height: 36px !important;
+  overflow: hidden;
+}
+.di-lottie-anim svg {
+  width: 36px !important;
+  height: 36px !important;
+  display: block;
+}
+
+/* Honor Elementor hidden utility classes without frontend.min.css */
+@media (min-width: 1025px) { .elementor-hidden-desktop { display: none !important; } }
+@media (min-width: 768px) and (max-width: 1024px) { .elementor-hidden-tablet { display: none !important; } }
+@media (max-width: 767px) { .elementor-hidden-mobile { display: none !important; } }
+
+.di-footer { display: none !important; }
