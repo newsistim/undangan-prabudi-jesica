@@ -1,0 +1,3459 @@
+/* === custom style 7 === */
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+
+/* === custom style 9 === */
+html.di-cover-lock,html.di-cover-lock body{overflow:hidden!important;overscroll-behavior:none}
+
+/* === custom style 10 === */
+.motionSection{position:relative!important;--di-w:100vw;--di-h:100vh}
+.motionSection .e-con:not(.kolomPertama){position:static!important}
+.motionSection .kolomPertama{--di-s:max(var(--di-w) / 1080, var(--di-h) / 1920);position:absolute!important;z-index:1;left:50%;top:calc(50% + (872 - 960) * var(--di-s));width:calc(502 * var(--di-s));max-width:none;transform:translate(-50%, -50%)}
+.motionSection .kolomPertama .elementor-widget-di-lottie{margin-top:calc(45.5 * var(--di-s))!important}
+.motionSection .kolomPertama .elementor-widget-di-lottie > .elementor-widget-container{margin:0!important}
+.motionSection .kolomPertama .di-lottie-anim{width:calc(91 * var(--di-s))!important;height:calc(91 * var(--di-s))!important}
+.motionSection .di-nm-title .elementor-heading-title{font-size:calc(36.4 * var(--di-s))!important}
+.motionSection .di-nm-name .elementor-heading-title{font-size:calc(109.2 * var(--di-s))!important}
+.motionSection .di-nm-amp .elementor-heading-title{font-size:calc(81.9 * var(--di-s))!important}
+.motionSection .di-nm-date .elementor-heading-title{font-size:calc(40.9 * var(--di-s))!important}
+
+/* === custom style 11 === */
+/* Adds spacing between items inside the wrapper */
+  .wrapper-acara {
+    gap: 30px !important; 
+  }
+
+  /* Optional: Make the gap smaller on mobile screens */
+  @media (max-width: 767px) {
+    .wrapper-acara {
+      gap: 30px !important;
+    }
+  }
+
+/* === custom style 12 === */
+.reveal{
+  position: relative;
+  transform: translateY(6rem) scale(0.93);
+  opacity: 0;
+  transition: 1s all ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.reveal.active{
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* === custom style 13 === */
+.revealin{
+  position: relative;
+  transform: translateZ(6rem) scale(0.93);
+  opacity: 0;
+  transition: 2s all ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.revealin.active{
+  transform: translatez(0);
+  opacity: 1;
+}
+
+/* GitHub Pages clean fallbacks */
+.di-bank-logo { height: 24px; width: auto; border-radius: 4px; }
+
+/* === GitHub Pages CSS Safety Overrides & Flexbox Icon Fixes === */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #2b1d14;
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+.elementor-invisible { visibility: visible !important; opacity: 1 !important; }
+.reveal { opacity: 1 !important; transform: none !important; }
+
+/* Constrain ALL Elementor inline SVG icons (fixes oversized envelope/pin/gift/IG/WA icons) */
+.e-font-icon-svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  max-width: 100%;
+  max-height: 100%;
+  fill: currentColor;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+/* Flexbox button wrapper (Buka Undangan, Google Map, Live Stream, IG) */
+.elementor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.elementor-button-content-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.elementor-button-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+.elementor-button-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: currentColor;
+}
+.elementor-button-text {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* Section icons (Map marker & Gift box) */
+.elementor-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.elementor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.elementor-widget-icon .elementor-icon svg {
+  width: 34px !important;
+  height: 34px !important;
+  fill: currentColor;
+}
+
+/* Social icons (Footer WhatsApp & Instagram) */
+.elementor-social-icons-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.elementor-grid-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.elementor-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+.elementor-social-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: currentColor;
+}
+
+/* Floating Audio Button */
+.di-audio {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9999;
+}
+.di-audio-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(107, 63, 34, 0.9);
+  color: #fff;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+.di-audio-toggle svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: currentColor;
+}
+.di-audio-icon--pause { display: none; }
+.di-audio.is-playing .di-audio-icon--play { display: none; }
+.di-audio.is-playing .di-audio-icon--pause { display: inline-flex; }
+
+/* Love Gift Bank Cards & Kirim Kado (Flexbox) */
+.di-bank {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.di-bank-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.di-bank-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.di-bank-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.di-bank-logo {
+  height: 24px;
+  width: auto;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.di-bank-copy,
+.di-gift-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.di-bank-copy svg,
+.di-gift-copy svg {
+  width: 15px !important;
+  height: 15px !important;
+  flex-shrink: 0;
+}
+.di-bank-done-icon,
+.di-gift-done-icon {
+  display: none;
+}
+.di-gift-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.di-gift-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.di-gift-icon svg {
+  width: 30px !important;
+  height: 30px !important;
+  fill: currentColor;
+}
+
+/* Countdown Timer Flexbox */
+.di-countdown-items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.di-countdown-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Gallery Flex Track */
+.di-gallery-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px 0 8px;
+  -webkit-overflow-scrolling: touch;
+}
+.di-gallery-slide {
+  flex: 0 0 78%;
+  scroll-snap-align: center;
+}
+.di-gallery-img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+/* RSVP & Wishes Layout Helpers */
+.di-rsvp-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.di-rsvp-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.di-wishes-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.di-site-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.di-site-logo-img {
+  max-width: 160px;
+  height: auto;
+}
+.emoji {
+  width: 1em !important;
+  height: 1em !important;
+  display: inline-block;
+  vertical-align: -0.1em;
+}
+.elementor-screen-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Fix oversized Lottie scroll-down indicator */
+.di-lottie {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 8px auto 0;
+}
+.di-lottie-anim {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 36px !important;
+  height: 36px !important;
+  overflow: hidden;
+}
+.di-lottie-anim svg {
+  width: 36px !important;
+  height: 36px !important;
+  display: block;
+}
+
+/* Honor Elementor hidden utility classes without frontend.min.css */
+@media (min-width: 1025px) { .elementor-hidden-desktop { display: none !important; } }
+@media (min-width: 768px) and (max-width: 1024px) { .elementor-hidden-tablet { display: none !important; } }
+@media (max-width: 767px) { .elementor-hidden-mobile { display: none !important; } }
+
+.di-footer { display: none !important; }
+
+/* === Polished RSVP & Wishes Styles === */
+/* Always hide honeypot anti-spam inputs */
+.di-rsvp-hp,
+.di-wishes-hp {
+  display: none !important;
+  visibility: hidden !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+.di-rsvp,
+.di-wishes {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 22px 20px;
+  background: rgba(255, 248, 238, 0.06);
+  border: 1px solid rgba(212, 163, 115, 0.35);
+  border-radius: 14px;
+  font-family: 'Lora', serif;
+  color: #f3e6d3;
+  box-sizing: border-box;
+}
+
+.di-rsvp-form,
+.di-wishes-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.di-rsvp-field,
+.di-wishes-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.di-rsvp-label,
+.di-wishes-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e6c9a2;
+  letter-spacing: 0.3px;
+}
+
+.di-rsvp-input,
+.di-wishes-input {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 163, 115, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff6ea;
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.di-rsvp-input::placeholder,
+.di-wishes-input::placeholder {
+  color: rgba(243, 230, 211, 0.55);
+}
+.di-rsvp-input:focus,
+.di-wishes-input:focus {
+  border-color: #d4a373;
+  background: rgba(255, 255, 255, 0.13);
+}
+
+/* Stepper (- / +) for guest count */
+.di-rsvp-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.di-rsvp-party {
+  width: 68px !important;
+  text-align: center;
+  padding: 8px 6px;
+}
+.di-rsvp-step {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 163, 115, 0.5);
+  background: rgba(139, 90, 43, 0.35);
+  color: #fff6ea;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.di-rsvp-step--minus::after { content: "−"; }
+.di-rsvp-step--plus::after { content: "+"; }
+.di-rsvp-hint,
+.di-wishes-counter {
+  font-size: 11px;
+  color: rgba(230, 201, 162, 0.72);
+  margin: 0;
+}
+
+/* Radio attendance pills */
+.di-rsvp-attendance {
+  border: 1px solid rgba(212, 163, 115, 0.3);
+  border-radius: 10px;
+  padding: 12px;
+}
+.di-rsvp-attendance-label {
+  padding: 0 6px;
+  font-size: 12px;
+}
+.di-rsvp-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.di-rsvp-choice {
+  flex: 1 1 95px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 163, 115, 0.35);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f3e6d3;
+  font-size: 12px;
+  cursor: pointer;
+  text-align: center;
+}
+.di-rsvp-choice-input {
+  accent-color: #c5915b;
+  margin: 0;
+}
+
+/* Submit buttons */
+.di-rsvp-submit,
+.di-wishes-submit {
+  width: 100%;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #a36a3c, #7a4924);
+  color: #fff8ee;
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.di-rsvp-submit:hover,
+.di-wishes-submit:hover {
+  opacity: 0.92;
+}
+
+/* Wishes feed cards */
+.di-wishes-feed {
+  margin-top: 18px;
+}
+.di-wishes-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.di-wishes-item {
+  list-style: none !important;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(255, 248, 238, 0.06);
+  border: 1px solid rgba(212, 163, 115, 0.28);
+}
+.di-wishes-item-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e6c9a2;
+}
+.di-wishes-item-message {
+  font-size: 13px;
+  color: #f3e6d3;
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+.di-wishes-pagination {
+  margin-top: 12px;
+  display: none;
+}
+.di-rsvp-status,
+.di-wishes-status {
+  font-size: 12px;
+  text-align: center;
+  color: #e6c9a2;
+  margin: 8px 0 0;
+}
+
+/* Prevent broken image frames */
+img[src=""], img:not([src]) { display: none !important; }
+
+/* === Polished Cover Button & Attendance Feature === */
+.cover-guest-input-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 8px auto 12px;
+  padding: 0 24px;
+}
+.cover-guest-input {
+  width: 100%;
+  max-width: 240px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(230, 201, 162, 0.55);
+  background: rgba(43, 29, 20, 0.62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff6ea;
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+.cover-guest-input::placeholder {
+  color: rgba(243, 230, 211, 0.72);
+}
+.cover-guest-input:focus {
+  border-color: #f0cfa0;
+  background: rgba(43, 29, 20, 0.8);
+  box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.25);
+}
+
+#btnOpens {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+#btnOpens a.elementor-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: 12px 28px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(230, 201, 162, 0.65) !important;
+  background: linear-gradient(135deg, #6b3f22 0%, #4a2a15 100%) !important;
+  color: #fff7ec !important;
+  font-family: 'Lora', serif !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.6px !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 240, 220, 0.18) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+  text-decoration: none !important;
+}
+#btnOpens a.elementor-button:hover {
+  transform: translateY(-2px) !important;
+  border-color: #f3d6ae !important;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42), 0 0 14px rgba(212, 163, 115, 0.3) !important;
+}
+#btnOpens a.elementor-button:active {
+  transform: translateY(0) !important;
+}
+#btnOpens .elementor-button-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: #f3d6ae !important;
+}
+
+.tautan-acara a.elementor-button {
+  padding: 10px 22px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(230, 201, 162, 0.55) !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Attendance summary list under RSVP */
+.di-rsvp-attendance-list-wrap {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(212, 163, 115, 0.28);
+}
+.di-rsvp-list-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e6c9a2;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.di-rsvp-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.di-rsvp-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: rgba(255, 248, 238, 0.06);
+  border: 1px solid rgba(212, 163, 115, 0.24);
+  font-size: 13px;
+}
+.di-rsvp-list-name {
+  color: #fff6ea;
+  font-weight: 600;
+}
+.di-rsvp-badge {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.di-rsvp-badge--attending { background: rgba(76, 175, 80, 0.22); color: #b7f0b9; border: 1px solid rgba(114, 214, 118, 0.4); }
+.di-rsvp-badge--not_attending { background: rgba(239, 83, 80, 0.22); color: #f8b4b4; border: 1px solid rgba(244, 114, 114, 0.4); }
+.di-rsvp-badge--undecided { background: rgba(255, 193, 7, 0.2); color: #ffe08a; border: 1px solid rgba(255, 213, 79, 0.4); }
+
+/* === Cross-Device Polish (Android / iOS / Desktop) === */
+html, body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+}
+
+/* Mobile viewport height safety (Android/iOS address bar won't clip cover button) */
+.foto-cover {
+  min-height: 100svh;
+  min-height: 100vh;
+}
+
+/* Prevent iOS Safari auto-zoom when tapping form inputs (requires >= 16px) */
+.cover-guest-input,
+.di-rsvp-input,
+.di-wishes-input {
+  font-size: 16px !important;
+}
+
+/* Subtle gold ornament divider under main section headings */
+.elementor-widget-heading .elementor-heading-title {
+  text-wrap: balance;
+}
+.elementor-element-26be728b .elementor-heading-title::after,
+.elementor-element-3a828c58 .elementor-heading-title::after,
+.elementor-element-4624c0f .elementor-heading-title::after,
+.elementor-element-69468e7a .elementor-heading-title::after,
+.elementor-element-7e901988 .elementor-heading-title::after,
+.elementor-element-7343149f .elementor-heading-title::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 1px;
+  margin: 10px auto 0;
+  background: linear-gradient(90deg, transparent, rgba(230, 201, 162, 0.85), transparent);
+}
+
+/* Refined countdown boxes (crisp & uniform on mobile/desktop) */
+.di-countdown-box {
+  min-width: 62px;
+  padding: 10px 8px;
+  border-radius: 12px;
+  background: rgba(43, 29, 20, 0.6);
+  border: 1px solid rgba(230, 201, 162, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+}
+.di-countdown-digits {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+/* Elevated Love Gift cards (BCA, SeaBank, BNI) & Kirim Kado */
+.di-bank-card,
+.di-gift-card {
+  padding: 16px 16px !important;
+  border-radius: 14px !important;
+  background: rgba(43, 29, 20, 0.55) !important;
+  border: 1px solid rgba(212, 163, 115, 0.38) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22) !important;
+}
+.di-bank-number {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.8px;
+}
+.di-bank-copy,
+.di-gift-copy {
+  padding: 6px 12px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(230, 201, 162, 0.45) !important;
+  background: rgba(139, 90, 43, 0.32) !important;
+  color: #fff6ea !important;
+  font-size: 12px !important;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.di-bank-copy:active,
+.di-gift-copy:active {
+  transform: scale(0.96);
+}
+
+/* Smooth, sharp gallery cards */
+.di-gallery-track {
+  scrollbar-width: none;
+  padding: 6px 10px 12px;
+}
+.di-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+.di-gallery-img {
+  border: 1px solid rgba(230, 201, 162, 0.28);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+}
+
+/* Safe-area spacing for iPhone home indicator / Android nav bar */
+.di-audio {
+  right: calc(16px + env(safe-area-inset-right));
+  bottom: calc(16px + env(safe-area-inset-bottom));
+}
+
+/* Gentle tap-highlight cleanup on mobile */
+a, button, input, textarea, label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Subtle polish on Love Story cards */
+.love-story-child > div {
+  border-radius: 14px;
+  border: 1px solid rgba(212, 163, 115, 0.28);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* Desktop polish: crisp gallery sizing */
+@media (min-width: 768px) {
+  .di-gallery-slide {
+    flex: 0 0 68%;
+  }
+  .di-gallery-img {
+    height: 390px;
+  }
+}
+
+/* === Ultra-Clean RSVP & Wishes Flexbox Redesign === */
+.di-rsvp,
+.di-wishes {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: min(100% - 28px, 440px);
+  margin: 0 auto;
+  padding: 26px 22px;
+  background: linear-gradient(180deg, rgba(66, 44, 28, 0.72) 0%, rgba(36, 23, 15, 0.85) 100%);
+  border: 1px solid rgba(230, 201, 162, 0.42);
+  border-radius: 18px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 240, 220, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #f6ead9;
+}
+
+.di-rsvp-form,
+.di-wishes-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.di-rsvp-field,
+.di-wishes-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+}
+
+.di-rsvp-label,
+.di-wishes-label,
+.di-rsvp-attendance-label {
+  display: block;
+  width: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-family: 'Lora', serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.4px !important;
+  color: #f0cfa0 !important;
+  text-align: left !important;
+}
+
+.di-rsvp-input,
+.di-wishes-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 15px !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(230, 201, 162, 0.38) !important;
+  background: rgba(20, 13, 8, 0.55) !important;
+  color: #fff8ee !important;
+  font-family: 'Lora', serif !important;
+  font-size: 16px !important;
+  line-height: 1.4 !important;
+  outline: none !important;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+.di-rsvp-input::placeholder,
+.di-wishes-input::placeholder {
+  color: rgba(240, 218, 190, 0.52) !important;
+}
+.di-rsvp-input:focus,
+.di-wishes-input:focus {
+  border-color: #e8c088 !important;
+  background: rgba(20, 13, 8, 0.72) !important;
+  box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.22) !important;
+}
+
+/* Guest Count Stepper — razor-centered Flexbox */
+.di-rsvp-party-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.di-rsvp-stepper {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(20, 13, 8, 0.45);
+  border: 1px solid rgba(230, 201, 162, 0.3);
+}
+.di-rsvp-step {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 9px !important;
+  border: 1px solid rgba(230, 201, 162, 0.4) !important;
+  background: rgba(163, 106, 60, 0.28) !important;
+  color: #fff6ea !important;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  transition: background 0.18s ease, transform 0.12s ease;
+}
+.di-rsvp-step:active {
+  transform: scale(0.94);
+  background: rgba(163, 106, 60, 0.5) !important;
+}
+.di-rsvp-party {
+  width: 56px !important;
+  min-height: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  text-align: center !important;
+  font-variant-numeric: tabular-nums !important;
+  font-weight: 600 !important;
+  color: #fff8ee !important;
+  -moz-appearance: textfield !important;
+  appearance: textfield !important;
+}
+.di-rsvp-party::-webkit-outer-spin-button,
+.di-rsvp-party::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+  margin: 0 !important;
+}
+.di-rsvp-hint,
+.di-wishes-counter {
+  font-size: 12px !important;
+  color: rgba(240, 207, 160, 0.72) !important;
+  margin: 0 !important;
+}
+
+/* Remove nested fieldset border & duplicate inner choice boxes */
+.di-rsvp-attendance {
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+.di-rsvp-choices {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  width: 100% !important;
+}
+.di-rsvp-choice {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 44px !important;
+  padding: 10px 8px !important;
+  margin: 0 !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(230, 201, 162, 0.36) !important;
+  background: rgba(20, 13, 8, 0.5) !important;
+  color: #f3e6d3 !important;
+  font-family: 'Lora', serif !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  position: relative !important;
+}
+/* Hide raw white browser radio dot & remove any inner legacy box/border */
+.di-rsvp-choice-input {
+  position: absolute !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  pointer-events: none !important;
+}
+.di-rsvp-choice-box,
+.di-rsvp-choice-mark,
+.di-rsvp-choice-text {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: inherit !important;
+  font: inherit !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1.25 !important;
+}
+.di-rsvp-choice-mark {
+  display: none !important;
+}
+/* Checked active state — crisp warm gold highlight */
+.di-rsvp-choice:has(.di-rsvp-choice-input:checked),
+.di-rsvp-choice.is-selected {
+  background: linear-gradient(135deg, #c28b52 0%, #8e592c 100%) !important;
+  border-color: #f3d6ae !important;
+  color: #fff9f0 !important;
+  font-weight: 600 !important;
+  box-shadow: 0 6px 16px rgba(194, 139, 82, 0.28) !important;
+}
+.di-rsvp-choice:hover {
+  border-color: #e6c9a2 !important;
+}
+
+/* Primary Submit Button (Kirim) */
+.di-rsvp-submit,
+.di-wishes-submit {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 48px !important;
+  padding: 12px 24px !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(243, 214, 174, 0.48) !important;
+  background: linear-gradient(135deg, #b87f47 0%, #7f4d24 100%) !important;
+  color: #fffaf2 !important;
+  font-family: 'Lora', serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.6px !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32) !important;
+  cursor: pointer !important;
+  transition: transform 0.16s ease, box-shadow 0.2s ease, opacity 0.2s ease !important;
+}
+.di-rsvp-submit:hover,
+.di-wishes-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38) !important;
+}
+.di-rsvp-submit:active,
+.di-wishes-submit:active {
+  transform: scale(0.985);
+}
+
+/* Small phones (Android/iOS <= 380px): keep 3 tiles clean without cramped text */
+@media (max-width: 380px) {
+  .di-rsvp,
+  .di-wishes {
+    padding: 20px 16px;
+  }
+  .di-rsvp-choice {
+    font-size: 12px !important;
+    padding: 9px 6px !important;
+  }
+}
+
+/* === Audit Pass: Accessibility, Tokens & Motion === */
+:root {
+  --pj-bg-deep: #1e130c;
+  --pj-surface: rgba(43, 29, 20, 0.72);
+  --pj-gold: #e6c9a2;
+  --pj-gold-bright: #f3d6ae;
+  --pj-bronze: #b87f47;
+  --pj-bronze-dark: #7f4d24;
+  --pj-ink: #fff8ee;
+  --pj-ink-muted: rgba(243, 230, 211, 0.82);
+}
+
+/* Keyboard accessibility: always show crisp focus ring */
+:where(a, button, input, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--pj-gold-bright) !important;
+  outline-offset: 2px !important;
+}
+
+/* Ensure touch targets >= 44px on mobile/desktop (ui-ux-pro-max P2) */
+.di-bank-copy,
+.di-gift-copy {
+  min-height: 44px !important;
+  padding: 10px 16px !important;
+}
+.di-rsvp-step {
+  min-width: 44px !important;
+  min-height: 44px !important;
+}
+.di-audio-toggle {
+  width: 46px !important;
+  height: 46px !important;
+}
+
+/* Higher contrast on subtle labels & hints (WCAG AA) */
+.di-rsvp-hint,
+.di-wishes-counter,
+.di-bank-owner-prefix,
+.di-gift-phone-prefix {
+  color: var(--pj-ink-muted) !important;
+}
+
+/* Respect user reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html, body { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* === Pro Max Gallery Framing & Lightbox === */
+.di-gallery-track {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 14px !important;
+  overflow-x: auto !important;
+  scroll-snap-type: x mandatory !important;
+  padding: 10px 14px 14px !important;
+  -webkit-overflow-scrolling: touch !important;
+  scrollbar-width: none !important;
+}
+.di-gallery-track::-webkit-scrollbar {
+  display: none !important;
+}
+.di-gallery-slide {
+  flex: 0 0 78% !important;
+  scroll-snap-align: center !important;
+  display: flex !important;
+}
+@media (min-width: 768px) {
+  .di-gallery-slide {
+    flex: 0 0 60% !important;
+  }
+}
+.di-gallery-link {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 1px solid rgba(230, 201, 162, 0.48) !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  background: #1a1009 !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35) !important;
+  cursor: zoom-in !important;
+  transition: transform 0.25s ease, border-color 0.25s ease !important;
+}
+.di-gallery-link:hover {
+  transform: translateY(-2px);
+  border-color: #f3d6ae !important;
+}
+/* True 3:4 portrait aspect ratio so Prabudi & Jesica's faces are NEVER cropped! */
+.di-gallery-img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 3 / 4 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.di-gallery-img--top {
+  object-position: center 12% !important;
+}
+.di-gallery-hint {
+  margin: 4px 0 0 !important;
+  text-align: center !important;
+  font-family: 'Lora', serif !important;
+  font-size: 12px !important;
+  color: rgba(240, 207, 160, 0.85) !important;
+  letter-spacing: 0.3px !important;
+}
+
+/* Also ensure solo groom & bride CSS portrait frames keep heads centered */
+.foto-mempelai-pria,
+.foto-mempelai-wanita,
+.portrait-foto-1,
+.portrait-foto-2 {
+  background-position: center 15% !important;
+  background-size: cover !important;
+}
+
+/* Lightbox modal (tap to zoom full photo) */
+.pj-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(14, 9, 5, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.pj-lightbox[hidden] {
+  display: none !important;
+}
+.pj-lightbox-img {
+  max-width: min(94vw, 680px);
+  max-height: 86vh;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(230, 201, 162, 0.45);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  object-fit: contain;
+}
+.pj-lightbox-close {
+  position: fixed;
+  top: max(16px, env(safe-area-inset-top));
+  right: max(16px, env(safe-area-inset-right));
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(230, 201, 162, 0.55);
+  background: rgba(43, 29, 20, 0.85);
+  color: #fff8ee;
+  font-size: 26px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* === Editorial Love Story & Gallery Hint Polish === */
+/* Fix low-contrast gallery hint on light cream background */
+.di-gallery-hint {
+  color: #5a3820 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  padding: 6px 12px 10px !important;
+  margin: 0 !important;
+}
+
+/* Love Story Section — clean warm parchment container */
+.love-story-section {
+  background: #fdf9f3 !important;
+  padding: 36px 20px 44px !important;
+}
+.love-story-section .elementor-element-2935746b {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.love-story-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 18px !important;
+  width: 100% !important;
+  max-width: 560px !important;
+  margin: 12px auto 0 !important;
+  padding: 0 !important;
+}
+
+.love-story-child {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Clean editorial card (replaces thick border, zero-padding & awkward spacing) */
+.love-story-child > div {
+  background: #ffffff !important;
+  border: 1px solid rgba(139, 90, 43, 0.2) !important;
+  border-left: 3px solid #9c6638 !important;
+  border-radius: 14px !important;
+  padding: 24px 24px !important;
+  box-shadow: 0 10px 26px rgba(74, 42, 21, 0.08) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  box-sizing: border-box !important;
+}
+
+.love-story-title .elementor-heading-title {
+  font-family: 'Cormorant Infant', 'Lora', serif !important;
+  font-size: 21px !important;
+  font-weight: 600 !important;
+  letter-spacing: 1.4px !important;
+  text-transform: uppercase !important;
+  color: #5e381d !important;
+  text-align: left !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+}
+
+.love-story-cerita .elementor-heading-title {
+  font-family: 'Lora', serif !important;
+  font-size: 14.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+  color: #4f3524 !important;
+  text-align: left !important;
+  word-spacing: normal !important;
+  letter-spacing: 0.1px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+@media (max-width: 480px) {
+  .love-story-section {
+    padding: 28px 16px 36px !important;
+  }
+  .love-story-child > div {
+    padding: 20px 18px !important;
+  }
+  .love-story-title .elementor-heading-title {
+    font-size: 19px !important;
+  }
+  .love-story-cerita .elementor-heading-title {
+    font-size: 14px !important;
+  }
+}
+
+/* === Master Section-by-Section Polish (All Skills Applied) === */
+:root {
+  --pj-espresso: #21140c;
+  --pj-mahogany: #3b2416;
+  --pj-bronze: #9c6638;
+  --pj-gold: #e6c9a2;
+  --pj-gold-bright: #f3d6ae;
+  --pj-parchment: #fbf6ee;
+  --pj-ink-dark: #432a1a;
+  --pj-ink-muted-dark: #6b4c36;
+  --pj-ink-light: #fff8ee;
+  --pj-radius-card: 16px;
+}
+
+/* 1. Cover: subtle dark vignette scrim so all cover text & controls have AA+ contrast */
+.foto-cover {
+  position: relative;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  background-position: center center !important;
+  background-size: cover !important;
+}
+.foto-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 14, 8, 0.48) 0%,
+    rgba(24, 14, 8, 0.22) 45%,
+    rgba(24, 14, 8, 0.72) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+.foto-cover > * {
+  position: relative;
+  z-index: 1;
+}
+.foto-cover .elementor-heading-title {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+/* 2. Quote section (QS. Ar-Rum: 21) */
+.kutipan-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  padding: 24px 20px !important;
+}
+.kutipan .elementor-heading-title {
+  line-height: 1.75 !important;
+  max-width: 460px;
+  margin: 0 auto !important;
+  text-wrap: balance;
+}
+.sumber-kutipan .elementor-heading-title {
+  letter-spacing: 1px !important;
+  font-style: italic !important;
+  opacity: 0.92;
+}
+
+/* 3. Bride & Groom Profiles */
+.mempelai-pria,
+.mempelai-wanita {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 12px 16px !important;
+}
+.foto-mempelai-pria,
+.foto-mempelai-wanita {
+  border-radius: 18px !important;
+  border: 2px solid rgba(230, 201, 162, 0.55) !important;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28) !important;
+  background-position: center 14% !important;
+  background-size: cover !important;
+}
+.orang-tua-mempelai-pria .elementor-heading-title,
+.orang-tua-mempelai-wanita .elementor-heading-title {
+  line-height: 1.65 !important;
+  max-width: 340px !important;
+  margin: 0 auto !important;
+  text-wrap: balance;
+}
+
+/* 4. Save The Date & Countdown */
+.di-countdown-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 8px 12px;
+}
+.di-countdown-items {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100%;
+  max-width: 360px;
+}
+.di-countdown-item {
+  flex: 1 1 0;
+  display: flex;
+}
+.di-countdown-box {
+  width: 100%;
+  padding: 12px 6px !important;
+  border-radius: 14px !important;
+  background: linear-gradient(180deg, rgba(66, 44, 28, 0.78), rgba(33, 20, 12, 0.88)) !important;
+  border: 1px solid rgba(230, 201, 162, 0.42) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28) !important;
+}
+.di-countdown-digits {
+  font-weight: 600 !important;
+  color: var(--pj-gold-bright) !important;
+}
+.di-countdown-label {
+  font-size: 11px !important;
+  letter-spacing: 0.6px !important;
+  text-transform: uppercase !important;
+  color: var(--pj-ink-light) !important;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+/* 5. Akad Nikah Event Card */
+.elementor-element-cf5d5e38 {
+  width: min(100% - 28px, 460px) !important;
+  margin: 0 auto !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(156, 102, 56, 0.28) !important;
+  box-shadow: 0 16px 36px rgba(43, 29, 20, 0.16) !important;
+  overflow: hidden !important;
+}
+.elementor-element-426030e2 {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 32px 24px !important;
+  gap: 6px !important;
+}
+.detail-tempat-acara .elementor-heading-title {
+  line-height: 1.65 !important;
+  max-width: 360px;
+  margin: 0 auto !important;
+}
+.tautan-acara a.elementor-button {
+  min-height: 44px !important;
+  padding: 10px 26px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #6b3f22 0%, #4a2a15 100%) !important;
+  border: 1px solid rgba(230, 201, 162, 0.6) !important;
+  color: #fff8ee !important;
+  font-family: 'Lora', serif !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+.tautan-acara a.elementor-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.32) !important;
+}
+
+/* 6. Love Gift (BCA / SeaBank / BNI) & Kirim Kado */
+.angpao-digital-container {
+  width: min(100% - 20px, 440px) !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+}
+.di-bank-card,
+.di-gift-card {
+  background: linear-gradient(180deg, rgba(66, 44, 28, 0.78), rgba(33, 20, 12, 0.88)) !important;
+  border: 1px solid rgba(230, 201, 162, 0.42) !important;
+  border-radius: var(--pj-radius-card) !important;
+  padding: 18px 20px !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28) !important;
+}
+.di-bank-name,
+.di-gift-title {
+  color: var(--pj-gold-bright) !important;
+  font-weight: 600 !important;
+}
+.di-bank-number {
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  color: var(--pj-ink-light) !important;
+  letter-spacing: 1px !important;
+}
+.di-bank-owner-name,
+.di-gift-recipient {
+  color: var(--pj-gold) !important;
+  font-weight: 600 !important;
+}
+.di-gift-address,
+.di-gift-phone-number {
+  color: var(--pj-ink-light) !important;
+  line-height: 1.6 !important;
+}
+
+/* 7. Closing / Terima Kasih Portrait Scrim */
+.portrait-foto-2 {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  background-position: center 14% !important;
+  background-size: cover !important;
+  padding: 56px 24px !important;
+}
+.portrait-foto-2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 14, 8, 0.45) 0%,
+    rgba(24, 14, 8, 0.65) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+.portrait-foto-2 > * {
+  position: relative;
+  z-index: 1;
+}
+.portrait-foto-2 .elementor-heading-title {
+  color: #fff8ee !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+  line-height: 1.65 !important;
+}
+
+/* 8. Sticky desktop left hero panel */
+.landscape-foto-1 {
+  position: relative !important;
+  background-position: center 16% !important;
+  background-size: cover !important;
+}
+.landscape-foto-1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 14, 8, 0.35) 0%,
+    rgba(24, 14, 8, 0.68) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+.landscape-foto-1 > * {
+  position: relative;
+  z-index: 1;
+}
+.landscape-foto-1 .elementor-heading-title {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+
+/* === High-Contrast Closing Terima Kasih Panel === */
+.portrait-foto-2 {
+  background-position: center 10% !important;
+  background-size: cover !important;
+  min-height: 480px !important;
+  padding: 40px 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+}
+.portrait-foto-2::before {
+  background: linear-gradient(
+    180deg,
+    rgba(18, 11, 6, 0.25) 0%,
+    rgba(18, 11, 6, 0.55) 40%,
+    rgba(18, 11, 6, 0.88) 100%
+  ) !important;
+}
+/* Glass panel directly behind closing text widgets for crisp 10:1+ readability */
+.portrait-foto-2 .elementor-widget-heading {
+  width: min(100%, 420px) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 6px 22px !important;
+  background: rgba(24, 14, 8, 0.72) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-left: 1px solid rgba(230, 201, 162, 0.35) !important;
+  border-right: 1px solid rgba(230, 201, 162, 0.35) !important;
+}
+.portrait-foto-2 .elementor-element-102330d2 {
+  padding-top: 24px !important;
+  border-top: 1px solid rgba(230, 201, 162, 0.42) !important;
+  border-radius: 18px 18px 0 0 !important;
+}
+.portrait-foto-2 .elementor-element-b023448 {
+  padding-bottom: 24px !important;
+  border-bottom: 1px solid rgba(230, 201, 162, 0.42) !important;
+  border-radius: 0 0 18px 18px !important;
+}
+.portrait-foto-2 .elementor-element-2ab0bafc {
+  width: min(100%, 420px) !important;
+  margin: 0 auto !important;
+  background: rgba(24, 14, 8, 0.72) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-left: 1px solid rgba(230, 201, 162, 0.35) !important;
+  border-right: 1px solid rgba(230, 201, 162, 0.35) !important;
+}
+.portrait-foto-2 .elementor-heading-title {
+  color: #fffaf2 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75) !important;
+}
+.portrait-foto-2 .elementor-element-102330d2 .elementor-heading-title,
+.portrait-foto-2 .elementor-element-b023448 .elementor-heading-title {
+  color: #f6dfb8 !important;
+}
+
+/* === Javanese Heritage Elements (Kawung, Gunungan & Wajik) === */
+/* Subtle Batik Kawung texture on light parchment Love Story section */
+.love-story-section {
+  background-color: #fbf5eb !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%239c6638' stroke-width='0.9' stroke-opacity='0.11'%3E%3Cellipse cx='30' cy='15' rx='10' ry='14'/%3E%3Cellipse cx='30' cy='45' rx='10' ry='14'/%3E%3Cellipse cx='15' cy='30' rx='14' ry='10'/%3E%3Cellipse cx='45' cy='30' rx='14' ry='10'/%3E%3Ccircle cx='30' cy='30' r='2.5' fill='%239c6638' fill-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E") !important;
+  background-repeat: repeat !important;
+  background-size: 60px 60px !important;
+}
+
+/* Subtle Batik Kawung gold motif on dark RSVP, Wishes & Love Gift sections */
+.elementor-element-7dfadf7b,
+.elementor-element-5b6af5e8,
+.angpao-digital-section {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23e6c9a2' stroke-width='0.8' stroke-opacity='0.09'%3E%3Cellipse cx='32' cy='16' rx='10' ry='14'/%3E%3Cellipse cx='32' cy='48' rx='10' ry='14'/%3E%3Cellipse cx='16' cy='32' rx='14' ry='10'/%3E%3Cellipse cx='48' cy='32' rx='14' ry='10'/%3E%3Ccircle cx='32' cy='32' r='2' fill='%23e6c9a2' fill-opacity='0.1'/%3E%3C/g%3E%3C/svg%3E") !important;
+  background-repeat: repeat !important;
+  background-size: 64px 64px !important;
+}
+
+/* Gunungan (Kayon) gold & bronze divider */
+.pj-java-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: min(100%, 240px);
+  margin: 0 auto 10px;
+}
+.pj-java-divider--gold {
+  color: #e6c9a2;
+}
+.pj-java-divider--dark {
+  color: #8a562c;
+}
+.pj-java-divider svg {
+  width: 30px !important;
+  height: 30px !important;
+  flex-shrink: 0;
+  opacity: 0.92;
+}
+.pj-java-line {
+  flex: 1;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+/* Delicate antique gold corner ornament framing on Akad Nikah & Closing card */
+.elementor-element-cf5d5e38 {
+  position: relative !important;
+  background-color: #fbf5eb !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%239c6638' stroke-width='0.9' stroke-opacity='0.11'%3E%3Cellipse cx='30' cy='15' rx='10' ry='14'/%3E%3Cellipse cx='30' cy='45' rx='10' ry='14'/%3E%3Cellipse cx='15' cy='30' rx='14' ry='10'/%3E%3Cellipse cx='45' cy='30' rx='14' ry='10'/%3E%3Ccircle cx='30' cy='30' r='2.5' fill='%239c6638' fill-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E") !important;
+  background-size: 56px 56px !important;
+}
+.elementor-element-cf5d5e38::before,
+.elementor-element-cf5d5e38::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: #a36a3c;
+  border-style: solid;
+  pointer-events: none;
+  opacity: 0.7;
+}
+.elementor-element-cf5d5e38::before {
+  top: 12px;
+  left: 12px;
+  border-width: 2px 0 0 2px;
+  border-top-left-radius: 6px;
+}
+.elementor-element-cf5d5e38::after {
+  bottom: 12px;
+  right: 12px;
+  border-width: 0 2px 2px 0;
+  border-bottom-right-radius: 6px;
+}
+
+/* Wajik (Javanese diamond) center motif accent on closing Terima Kasih card */
+.portrait-foto-2 .elementor-element-102330d2 .elementor-heading-title::after {
+  content: "◆";
+  display: block;
+  font-family: sans-serif;
+  font-size: 10px;
+  letter-spacing: 6px;
+  color: #e6c9a2;
+  opacity: 0.85;
+  margin: 8px auto 0;
+}
+
+/* Ensure Love Story card headings & prose stay razor sharp over Kawung texture */
+.love-story-child > div {
+  background: rgba(255, 252, 247, 0.94) !important;
+  border-left: 3.5px solid #8a562c !important;
+  border-top: 1px solid rgba(138, 86, 44, 0.22) !important;
+  border-right: 1px solid rgba(138, 86, 44, 0.22) !important;
+  border-bottom: 1px solid rgba(138, 86, 44, 0.22) !important;
+}
+
+/* Subtle golden inner rim on bride/groom portrait frames (keraton style) */
+.foto-mempelai-pria,
+.foto-mempelai-wanita {
+  outline: 1px solid rgba(230, 201, 162, 0.35);
+  outline-offset: 6px;
+}
+
+/* === Wishes WhatsApp Submit === */
+.di-wishes-submit--wa {
+  gap: 8px !important;
+}
+.di-wishes-submit--wa .di-wa-icon {
+  width: 18px !important;
+  height: 18px !important;
+  flex-shrink: 0;
+  display: inline-block;
+}
+.di-wishes-wa-link {
+  color: #f3d7a8 !important;
+  text-decoration: underline !important;
+  font-weight: 600;
+  margin-left: 4px;
+}
+.di-wishes-wa-link:hover {
+  color: #fff6e5 !important;
+}
+
+/* === Lightweight Cross-Device Parallax Engine (Android / iOS / Desktop) === */
+.pj-parallax-el {
+  will-change: transform;
+  transform: translate3d(0, var(--pj-py, 0px), 0);
+  transition: transform 0.08s linear;
+}
+.pj-java-divider {
+  will-change: transform;
+  transform: translate3d(0, var(--pj-py, 0px), 0);
+}
+.portrait-foto-2 {
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center calc(10% + var(--pj-bg-shift, 0px)) !important;
+  will-change: background-position;
+}
+.love-story-section,
+.angpao-digital-section,
+.elementor-element-7dfadf7b,
+.elementor-element-5b6af5e8 {
+  background-position-y: var(--pj-pat-y, 0px);
+}
+.pj-parallax-portrait {
+  will-change: transform;
+  transform: translate3d(0, var(--pj-py, 0px), 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pj-parallax-el,
+  .pj-java-divider,
+  .pj-parallax-portrait {
+    transform: none !important;
+    will-change: auto !important;
+  }
+  .portrait-foto-2 {
+    background-position: center 10% !important;
+    will-change: auto !important;
+  }
+}
+
+/* === Playing Music Button Polish === */
+@keyframes pjSpinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.di-audio.is-playing .di-audio-toggle {
+  box-shadow: 0 0 0 4px rgba(230, 201, 162, 0.35), 0 6px 18px rgba(0, 0, 0, 0.38);
+}
+.di-audio.is-playing .di-audio-icon--pause svg {
+  animation: pjSpinSlow 6s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .di-audio.is-playing .di-audio-icon--pause svg {
+    animation: none;
+  }
+}
+
+/* === Fix: Prevent .kolomPertama horizontal row flash before 8.8s delay === */
+.motionSection .kolomPertama {
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: calc(6 * var(--di-s));
+}
+.motionSection .kolomPertama > .elementor-widget {
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: center !important;
+}
+.motionSection .kolomPertama .elementor-heading-title {
+  text-align: center !important;
+  white-space: normal !important;
+}
+
+/* === Fix: Compact Akad Nikah Card Rhythm & Clean Corner Brackets === */
+.elementor-2973 .elementor-element.elementor-element-cf5d5e38::before,
+.elementor-2973 .elementor-element.elementor-element-cf5d5e38::after {
+  background: none !important;
+  background-image: none !important;
+  background-color: transparent !important;
+}
+.elementor-2973 .elementor-element.elementor-element-426030e2 {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  padding: 28px 20px 30px !important;
+  gap: 6px !important;
+  --widgets-spacing: 0px 0px;
+  --widgets-spacing-row: 0px;
+  --widgets-spacing-column: 0px;
+}
+.elementor-2973 .elementor-element.elementor-element-426030e2 > .elementor-widget,
+.elementor-2973 .elementor-element.elementor-element-426030e2 > .elementor-widget:not(:last-child) {
+  --kit-widget-spacing: 0px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.elementor-2973 .elementor-element.elementor-element-426030e2 .pj-java-divider {
+  margin-bottom: 6px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-426030e2 .elementor-spacer {
+  display: block !important;
+  width: 100%;
+}
+.elementor-2973 .elementor-element.elementor-element-426030e2 .elementor-spacer-inner {
+  height: 0 !important;
+}
+.elementor-2973 .elementor-element.elementor-element-d98596d4 {
+  height: 10px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-4b7247aa {
+  height: 14px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-2c3f9e50 {
+  height: 4px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-7d1bb584 {
+  height: 2px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-bebce9d4 {
+  height: 14px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-b90c19d6 .elementor-heading-title {
+  margin: 0 !important;
+  line-height: 1.15 !important;
+}
+.elementor-2973 .elementor-element.elementor-element-f3a586ce .elementor-heading-title,
+.elementor-2973 .elementor-element.elementor-element-3f740771 .elementor-heading-title,
+.elementor-2973 .elementor-element.elementor-element-f0382066 .elementor-heading-title,
+.elementor-2973 .elementor-element.elementor-element-0f683806 .elementor-heading-title,
+.elementor-2973 .elementor-element.elementor-element-4889da43 .elementor-heading-title {
+  margin: 0 !important;
+  line-height: 1.35 !important;
+}
+.elementor-2973 .elementor-element.elementor-element-c42fc9fc .elementor-icon-wrapper {
+  line-height: 1 !important;
+}
+.elementor-2973 .elementor-element.elementor-element-910f3d8 .elementor-button {
+  min-height: 44px;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 10px 24px !important;
+}
+
+/* === Precision Fix: Reset browser default h2 margins & lock Gunungan hero text === */
+.elementor-widget-heading .elementor-heading-title {
+  margin: 0;
+  padding: 0;
+}
+
+.motionSection .kolomPertama {
+  --di-s: min(var(--di-w) / 1080, var(--di-h) / 1920);
+  position: absolute !important;
+  z-index: 2 !important;
+  left: 50% !important;
+  top: 46% !important;
+  width: min(82%, calc(520 * var(--di-s))) !important;
+  max-width: 82% !important;
+  transform: translate(-50%, -50%) !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: clamp(2px, 0.8vh, 8px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  --widgets-spacing: 0px 0px;
+  --widgets-spacing-row: 0px;
+  --widgets-spacing-column: 0px;
+}
+.motionSection .kolomPertama > .elementor-widget,
+.motionSection .kolomPertama > .elementor-widget:not(:last-child) {
+  --kit-widget-spacing: 0px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  text-align: center !important;
+}
+.motionSection .kolomPertama .elementor-heading-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.08 !important;
+  text-align: center !important;
+  white-space: normal !important;
+}
+.motionSection .di-nm-title .elementor-heading-title {
+  font-size: clamp(11px, 3.2vw, 17px) !important;
+  letter-spacing: 0.14em !important;
+  margin-bottom: clamp(4px, 1vh, 10px) !important;
+}
+.motionSection .di-nm-name .elementor-heading-title {
+  font-size: clamp(32px, 10.2vw, 52px) !important;
+  line-height: 1.04 !important;
+}
+.motionSection .di-nm-amp .elementor-heading-title {
+  font-size: clamp(22px, 6.8vw, 34px) !important;
+  line-height: 1.0 !important;
+  margin: clamp(0px, 0.3vh, 4px) 0 !important;
+}
+.motionSection .di-nm-date .elementor-heading-title {
+  font-size: clamp(13px, 3.8vw, 19px) !important;
+  letter-spacing: 0.22em !important;
+  margin-top: clamp(6px, 1.4vh, 14px) !important;
+}
+.motionSection .kolomPertama .elementor-element-204c2800 {
+  display: none !important;
+}
+.motionSection .kolomPertama .elementor-widget-di-lottie {
+  margin-top: clamp(8px, 1.8vh, 16px) !important;
+}
+.motionSection .kolomPertama .di-lottie {
+  margin: 0 auto !important;
+}
+.motionSection .kolomPertama .di-lottie-anim,
+.motionSection .kolomPertama .di-lottie-anim svg {
+  width: clamp(26px, 6.5vw, 34px) !important;
+  height: clamp(26px, 6.5vw, 34px) !important;
+}
+
+/* === Wishes Section High-Contrast & Scrollable Guestbook Feed === */
+.elementor-2973 .elementor-element.elementor-element-7343149f .elementor-heading-title {
+  color: #f3d7a8 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+.elementor-2973 .elementor-element.elementor-element-3c9da52f .elementor-heading-title {
+  color: #e6c9a2 !important;
+  opacity: 0.95 !important;
+}
+.di-wishes-list {
+  max-height: 360px !important;
+  overflow-y: auto !important;
+  padding-right: 4px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  margin-top: 14px !important;
+  -webkit-overflow-scrolling: touch;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  background-color: rgba(255, 245, 230, 0.08) !important;
+  border: 1px solid rgba(230, 201, 162, 0.32) !important;
+  border-left: 3px solid #c69a4a !important;
+  border-radius: 12px !important;
+  padding: 12px 14px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item-head {
+  display: flex !important;
+  align-items: baseline !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  margin-bottom: 4px !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item-name {
+  color: #f3d7a8 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item-time {
+  color: rgba(230, 201, 162, 0.72) !important;
+  font-size: 11px !important;
+  white-space: nowrap;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item-message {
+  color: #f5ebdc !important;
+  font-size: 14px !important;
+  line-height: 1.55 !important;
+  margin: 0 !important;
+}
+
+/* === Wishes Auto-Scroll & Smooth Thin Scrollbar === */
+.di-wishes-list {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(230, 201, 162, 0.45) transparent;
+}
+.di-wishes-list::-webkit-scrollbar {
+  width: 5px;
+}
+.di-wishes-list::-webkit-scrollbar-thumb {
+  background: rgba(230, 201, 162, 0.45);
+  border-radius: 999px;
+}
+.di-wishes-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* === Credit Footer (M.Abdul Yahya) === */
+.pj-credit-footer {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 26px 20px calc(86px + env(safe-area-inset-bottom));
+  background-color: #1c130d;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c69a4a' stroke-width='0.75' stroke-opacity='0.09'%3E%3Cellipse cx='30' cy='15' rx='10' ry='14'/%3E%3Cellipse cx='30' cy='45' rx='10' ry='14'/%3E%3Cellipse cx='15' cy='30' rx='14' ry='10'/%3E%3Cellipse cx='45' cy='30' rx='14' ry='10'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 56px 56px;
+  border-top: 1px solid rgba(198, 154, 74, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+.pj-credit-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: min(200px, 70%);
+  color: #c69a4a;
+  font-size: 11px;
+  line-height: 1;
+}
+.pj-credit-ornament span {
+  flex: 1;
+  height: 1px;
+  background: rgba(198, 154, 74, 0.45);
+}
+.pj-credit-ornament b {
+  font-weight: 400;
+}
+.pj-credit-by {
+  margin: 0 !important;
+  font-family: "Cormorant Infant", Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 0.4px;
+  color: #e6c9a2;
+}
+.pj-credit-by strong {
+  color: #f8e6c6;
+  font-weight: 600;
+}
+.pj-credit-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #6b3f22, #4a2a15);
+  border: 1px solid rgba(230, 201, 162, 0.45);
+  color: #fff6e5 !important;
+  font-family: "Lora", Georgia, serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.16s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+.pj-credit-wa svg {
+  flex-shrink: 0;
+  color: #7ee7a3;
+}
+.pj-credit-wa:hover {
+  border-color: #f3d7a8;
+  transform: translateY(-1px);
+  opacity: 0.96;
+}
+.pj-credit-wa:focus-visible {
+  outline: 2px solid #f3d7a8;
+  outline-offset: 3px;
+}
+
+/* === Pro Max Wishes Feed: Fade Mask, Live Header, Monogram Avatar & Gold Progress Bar === */
+@keyframes pjLivePulse {
+  0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 0 0 rgba(212, 168, 83, 0.55); }
+  50% { opacity: 0.72; transform: scale(0.92); box-shadow: 0 0 0 5px rgba(212, 168, 83, 0); }
+}
+
+.di-wishes-feed {
+  position: relative;
+  margin-top: 18px !important;
+}
+
+.pj-wishes-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 2px 10px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid rgba(230, 201, 162, 0.18);
+}
+
+.pj-wishes-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pj-wishes-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d4a853;
+  animation: pjLivePulse 1.8s ease-in-out infinite;
+  flex-shrink: 0;
+}
+.pj-wishes-dot.is-paused {
+  animation: none;
+  opacity: 0.4;
+}
+
+.pj-wishes-count {
+  font-family: "Cormorant Infant", Georgia, serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #f3d7a8;
+}
+
+.pj-wishes-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 245, 230, 0.08);
+  border: 1px solid rgba(230, 201, 162, 0.35);
+  color: #f3d7a8;
+  font-family: "Lora", Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.pj-wishes-toggle:hover {
+  background: rgba(212, 168, 83, 0.18);
+  border-color: #f3d7a8;
+}
+.pj-wishes-toggle:active {
+  transform: scale(0.96);
+}
+.pj-wishes-toggle:focus-visible {
+  outline: 2px solid #f3d7a8;
+  outline-offset: 2px;
+}
+
+/* Cinematic soft top/bottom fade masks */
+.di-wishes-list {
+  max-height: 340px !important;
+  padding: 16px 6px 18px 2px !important;
+  margin-top: 4px !important;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  scroll-behavior: auto;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  background: linear-gradient(135deg, rgba(255, 245, 228, 0.11), rgba(107, 63, 34, 0.16)) !important;
+  border: 1px solid rgba(230, 201, 162, 0.24) !important;
+  border-left: 3px solid #d4a853 !important;
+  border-radius: 14px !important;
+  padding: 13px 15px !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item:hover {
+  border-color: rgba(243, 215, 168, 0.58) !important;
+  transform: translateX(2px);
+}
+
+.di-wishes-item-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.di-wishes-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #d4a853, #8f5c2b);
+  color: #1c130d;
+  font-family: "Cormorant Infant", Georgia, serif;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.pj-wishes-progress {
+  width: 100%;
+  height: 3px;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: rgba(230, 201, 162, 0.14);
+  overflow: hidden;
+}
+.pj-wishes-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #9c6638, #f3d7a8);
+  transition: width 0.08s linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pj-wishes-dot { animation: none; }
+}
+
+/* === Animated Spotlight Auto-Scroll Choreography === */
+@keyframes pjGoldShimmer {
+  0% { transform: translateX(-130%) skewX(-18deg); }
+  100% { transform: translateX(220%) skewX(-18deg); }
+}
+@keyframes pjWishPop {
+  0% { opacity: 0; transform: translateY(14px) scale(0.95); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.di-wishes-list {
+  perspective: 900px;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  position: relative;
+  overflow: hidden;
+  will-change: transform, opacity;
+  transform-origin: center center;
+  transition: border-color 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+}
+
+/* Soft diagonal antique-gold light sheen when a card glides into the center spotlight */
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(243, 215, 168, 0.14) 50%,
+    transparent 100%
+  );
+  transform: translateX(-130%) skewX(-18deg);
+  pointer-events: none;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight {
+  border-color: rgba(243, 215, 168, 0.72) !important;
+  border-left-color: #f3d7a8 !important;
+  background: linear-gradient(135deg, rgba(255, 245, 228, 0.17), rgba(130, 78, 38, 0.24)) !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.36), 0 0 16px rgba(212, 168, 83, 0.22) !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight::after {
+  animation: pjGoldShimmer 1.65s ease-out 1;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight .di-wishes-avatar {
+  box-shadow: 0 0 0 2px rgba(243, 215, 168, 0.55), 0 4px 12px rgba(0, 0, 0, 0.38);
+}
+
+.di-wishes-item.pj-wish-enter {
+  animation: pjWishPop 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Tiny animated scroll wave bars in toolbar */
+.pj-wishes-wave {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+  margin-left: 2px;
+}
+.pj-wishes-wave i {
+  display: block;
+  width: 2.5px;
+  height: 4px;
+  border-radius: 999px;
+  background: #d4a853;
+  animation: pjWaveBar 1.1s ease-in-out infinite;
+}
+.pj-wishes-wave i:nth-child(2) { animation-delay: 0.2s; }
+.pj-wishes-wave i:nth-child(3) { animation-delay: 0.4s; }
+.pj-wishes-wave.is-paused i {
+  animation: none;
+  height: 4px;
+  opacity: 0.35;
+}
+@keyframes pjWaveBar {
+  0%, 100% { height: 4px; opacity: 0.55; }
+  50% { height: 11px; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight::after,
+  .di-wishes-item.pj-wish-enter,
+  .pj-wishes-wave i {
+    animation: none !important;
+  }
+}
+
+/* === Fix: Prevent wishes cards from shrinking/clipping inside flex scroll container === */
+.di-wishes-list > .di-wishes-item,
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  flex: 0 0 auto !important;
+  flex-shrink: 0 !important;
+  height: auto !important;
+  min-height: auto !important;
+  box-sizing: border-box !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item-head {
+  flex-wrap: wrap !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item-message {
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* === Premium Pop-Up Effect on Active Next Wish === */
+@keyframes pjAvatarPop {
+  0%   { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(243, 215, 168, 0.72); }
+  50%  { transform: scale(1.12); box-shadow: 0 0 0 6px rgba(243, 215, 168, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 2px rgba(243, 215, 168, 0.55), 0 4px 12px rgba(0, 0, 0, 0.38); }
+}
+
+@keyframes pjCardBloom {
+  0%   { box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3), 0 0 0 0 rgba(243, 215, 168, 0.48); }
+  40%  { box-shadow: 0 18px 36px rgba(0, 0, 0, 0.44), 0 0 24px rgba(212, 168, 83, 0.42), 0 0 0 2px rgba(243, 215, 168, 0.5); }
+  100% { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 0 18px rgba(212, 168, 83, 0.25); }
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight {
+  z-index: 5;
+  animation: pjCardBloom 0.58s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight .di-wishes-avatar {
+  animation: pjAvatarPop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight::after {
+  animation: pjGoldShimmer 1.15s ease-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight,
+  .elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight .di-wishes-avatar {
+    animation: none !important;
+  }
+}
+
+/* === Fix: Keep pop-up card & glow strictly inside the wishes scroll box === */
+.di-wishes-list {
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  padding: 18px 18px 22px 18px !important;
+  box-sizing: border-box !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* === Ultra-Smooth 60/120fps Pop-Up Refinement === */
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform-style: preserve-3d;
+  transition: border-color 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+              background 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.58s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight {
+  animation: none !important;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.38), 0 0 20px rgba(212, 168, 83, 0.26) !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item .di-wishes-avatar {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight .di-wishes-avatar {
+  animation: none !important;
+  transform: scale(1.06);
+  box-shadow: 0 0 0 2px rgba(243, 215, 168, 0.62), 0 6px 14px rgba(0, 0, 0, 0.36);
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight::after {
+  animation: pjGoldShimmer 1.5s cubic-bezier(0.22, 1, 0.36, 1) 1;
+}
+
+/* === Zero-Flicker Compositor Fix === */
+.di-wishes-list {
+  perspective: none !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item {
+  transform-style: flat !important;
+  -webkit-font-smoothing: antialiased;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  will-change: transform, opacity;
+  transition: border-color 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.48s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight {
+  animation: none !important;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.34), 0 0 16px rgba(212, 168, 83, 0.22) !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item::after {
+  animation: none !important;
+  display: none !important;
+}
+.elementor-2973 .elementor-element.elementor-element-3f5af609 .di-wishes-item.is-spotlight::after {
+  display: none !important;
+}
+
+/* === Pro Max Love Gift & Kirim Kado — Harmonized Royal Keraton Jawa === */
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  width: 100% !important;
+  max-width: 420px !important;
+  margin: 0 auto !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-card,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-card {
+  position: relative !important;
+  background: linear-gradient(155deg, #fffdf9 0%, #f7efe1 62%, #f1e5d1 100%) !important;
+  border: 1px solid rgba(173, 128, 60, 0.44) !important;
+  border-radius: 16px !important;
+  padding: 22px 22px 20px !important;
+  box-shadow:
+    inset 0 0 0 5px rgba(255, 252, 245, 0.72),
+    inset 0 0 0 6px rgba(179, 132, 60, 0.18),
+    0 10px 26px rgba(74, 48, 22, 0.08),
+    0 2px 6px rgba(74, 48, 22, 0.04) !important;
+  overflow: hidden !important;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-card::before,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-card::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 24px !important;
+  right: 24px !important;
+  height: 2px !important;
+  background: linear-gradient(90deg, transparent, rgba(196, 150, 74, 0.78), transparent) !important;
+  pointer-events: none !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-card:hover,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-card:hover {
+  transform: translateY(-2px) !important;
+  border-color: rgba(173, 128, 60, 0.72) !important;
+  box-shadow:
+    inset 0 0 0 5px rgba(255, 252, 245, 0.8),
+    inset 0 0 0 6px rgba(179, 132, 60, 0.26),
+    0 14px 32px rgba(74, 48, 22, 0.12),
+    0 4px 10px rgba(74, 48, 22, 0.05) !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding-bottom: 14px !important;
+  margin-bottom: 14px !important;
+  border-bottom: 1px dashed rgba(173, 128, 60, 0.34) !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-logo {
+  height: 36px !important;
+  width: auto !important;
+  max-width: 126px !important;
+  display: block !important;
+  border-radius: 7px !important;
+  box-shadow: 0 2px 8px rgba(79, 49, 22, 0.08) !important;
+}
+
+/* Hide redundant plain-text bank name beside the engraved crest */
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-name {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-number {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(20px, 5.2vw, 24px) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  font-variant-numeric: tabular-nums !important;
+  color: #3a2311 !important;
+  line-height: 1.25 !important;
+  margin: 0 0 6px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-owner {
+  font-size: 13px !important;
+  color: #7b5732 !important;
+  letter-spacing: 0.04em !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-owner-name {
+  font-weight: 700 !important;
+  color: #543519 !important;
+  letter-spacing: 0.06em !important;
+}
+
+/* Antique-bronze luxury copy buttons (WCAG AA + >= 44px touch target) */
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-copy,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-copy {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  min-height: 44px !important;
+  padding: 0 18px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, #865728 0%, #5c3716 100%) !important;
+  color: #fdf6eb !important;
+  border: 1px solid rgba(226, 189, 120, 0.52) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+  box-shadow: 0 4px 12px rgba(74, 43, 18, 0.22) !important;
+  cursor: pointer !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-copy:hover,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-copy:hover {
+  transform: translateY(-1px) !important;
+  filter: brightness(1.06) !important;
+  box-shadow: 0 6px 16px rgba(74, 43, 18, 0.28) !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-copy:focus-visible,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-copy:focus-visible {
+  outline: 2px solid #9c6b2f !important;
+  outline-offset: 2px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-11b83ac .di-bank-copy.is-copied,
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-copy.is-copied {
+  background: linear-gradient(135deg, #3f6a47 0%, #2d4e33 100%) !important;
+  border-color: rgba(168, 214, 174, 0.55) !important;
+}
+
+/* Harmonized Kirim Kado card */
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift {
+  width: 100% !important;
+  max-width: 420px !important;
+  margin: 0 auto !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  gap: 12px !important;
+  padding: 26px 24px 24px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-icon {
+  width: 54px !important;
+  height: 54px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, #f8eedc 0%, #ebd9bb 100%) !important;
+  border: 1px solid rgba(173, 128, 60, 0.48) !important;
+  box-shadow: 0 4px 12px rgba(79, 49, 22, 0.1) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto 2px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-icon svg {
+  width: 24px !important;
+  height: 24px !important;
+  fill: #7b4f1d !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-title {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: #4a2d14 !important;
+  letter-spacing: 0.04em !important;
+  margin: 0 0 6px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-recipient {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  color: #8c622e !important;
+  margin-bottom: 6px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-address {
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #4f331a !important;
+  max-width: 300px !important;
+  margin: 0 auto 6px !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-phone {
+  font-size: 13px !important;
+  color: #7b5732 !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-phone-number {
+  color: #3a2311 !important;
+  font-weight: 700 !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-54080b40 .di-gift-copy {
+  margin-top: 4px !important;
+  padding: 0 24px !important;
+}
+
+/* === Pro Max Royal Keraton Jawa Closing Finale & Credit Seamless Blend === */
+.pj-credit-footer {
+  padding: 24px 20px 18px !important;
+  background-color: #1a110b !important;
+  border-top: 1px solid rgba(198, 154, 74, 0.32) !important;
+  border-bottom: none !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-43c40d1 {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: auto !important;
+  margin: 0 !important;
+  padding: 28px 24px calc(92px + env(safe-area-inset-bottom)) !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+  background-color: #1a110b !important;
+  background-image:
+    radial-gradient(ellipse 75% 65% at 50% 42%, rgba(212, 168, 83, 0.16) 0%, transparent 72%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c69a4a' stroke-width='0.75' stroke-opacity='0.09'%3E%3Cellipse cx='30' cy='15' rx='10' ry='14'/%3E%3Cellipse cx='30' cy='45' rx='10' ry='14'/%3E%3Cellipse cx='15' cy='30' rx='14' ry='10'/%3E%3Cellipse cx='45' cy='30' rx='14' ry='10'/%3E%3C/g%3E%3C/svg%3E") !important;
+  background-size: 100% 100%, 56px 56px !important;
+  background-repeat: no-repeat, repeat !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-43c40d1::before {
+  content: "" !important;
+  display: block !important;
+  width: min(260px, 68%) !important;
+  height: 1px !important;
+  margin: 0 auto 24px !important;
+  background: linear-gradient(90deg, transparent, rgba(212, 168, 83, 0.65), transparent) !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-9c37acf,
+.elementor-2973 .elementor-element.elementor-element-38ee99d {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  width: 100% !important;
+  max-width: 480px !important;
+  min-height: auto !important;
+  padding: 26px 24px !important;
+  margin: 0 auto !important;
+  border-radius: 18px !important;
+  background: linear-gradient(155deg, rgba(255, 245, 224, 0.06) 0%, rgba(112, 70, 34, 0.14) 100%) !important;
+  background-image: linear-gradient(155deg, rgba(255, 245, 224, 0.06) 0%, rgba(112, 70, 34, 0.14) 100%) !important;
+  border: 1px solid rgba(212, 168, 83, 0.34) !important;
+  box-shadow:
+    inset 0 0 0 5px rgba(26, 17, 11, 0.42),
+    inset 0 0 0 6px rgba(212, 168, 83, 0.16),
+    0 12px 32px rgba(0, 0, 0, 0.32) !important;
+  gap: 8px !important;
+  box-sizing: border-box !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-9c37acf {
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-27ac95a4,
+.elementor-2973 .elementor-element.elementor-element-f5c480 {
+  display: none !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-7081fb36 .elementor-heading-title {
+  font-family: system-ui, -apple-system, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.28em !important;
+  text-transform: uppercase !important;
+  color: #d6ae6c !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-2b5a01a .elementor-heading-title {
+  font-family: "Great Vibes", "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(34px, 7.5vw, 50px) !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.02em !important;
+  color: #fae5be !important;
+  text-shadow: 0 2px 16px rgba(212, 168, 83, 0.32) !important;
+  margin: 2px 0 4px !important;
+  padding: 0 6px !important;
+  text-align: center !important;
+}
+
+.elementor-2973 .elementor-element.elementor-element-75435de .elementor-heading-title {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.3em !important;
+  font-variant-numeric: tabular-nums !important;
+  color: #e6cfa9 !important;
+  margin: 6px 0 0 !important;
+  padding-top: 10px !important;
+  border-top: 1px solid rgba(212, 168, 83, 0.28) !important;
+  min-width: 170px !important;
+  text-align: center !important;
+}
+
+/* === Premium Royal Keraton Jawa Door Reveal on "Buka Undangan" === */
+.pj-reveal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  pointer-events: all;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pj-reveal-overlay.is-opening {
+  pointer-events: none;
+}
+
+.pj-reveal-door {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.5%;
+  background-color: #1c120b;
+  background-image:
+    radial-gradient(ellipse 90% 70% at 100% 50%, rgba(212, 168, 83, 0.14), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c69a4a' stroke-width='0.8' stroke-opacity='0.12'%3E%3Cellipse cx='32' cy='16' rx='11' ry='15'/%3E%3Cellipse cx='32' cy='48' rx='11' ry='15'/%3E%3Cellipse cx='16' cy='32' rx='15' ry='11'/%3E%3Cellipse cx='48' cy='32' rx='15' ry='11'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 60px 60px;
+  transition: transform 1.15s cubic-bezier(0.76, 0, 0.24, 1);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.pj-reveal-door--left {
+  left: 0;
+  border-right: 1.5px solid rgba(218, 175, 92, 0.65);
+  box-shadow: inset -18px 0 36px rgba(0, 0, 0, 0.45);
+}
+
+.pj-reveal-door--right {
+  right: 0;
+  background-image:
+    radial-gradient(ellipse 90% 70% at 0% 50%, rgba(212, 168, 83, 0.14), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c69a4a' stroke-width='0.8' stroke-opacity='0.12'%3E%3Cellipse cx='32' cy='16' rx='11' ry='15'/%3E%3Cellipse cx='32' cy='48' rx='11' ry='15'/%3E%3Cellipse cx='16' cy='32' rx='15' ry='11'/%3E%3Cellipse cx='48' cy='32' rx='15' ry='11'/%3E%3C/g%3E%3C/svg%3E");
+  border-left: 1.5px solid rgba(218, 175, 92, 0.65);
+  box-shadow: inset 18px 0 36px rgba(0, 0, 0, 0.45);
+}
+
+.pj-reveal-overlay.is-opening .pj-reveal-door--left {
+  transform: translate3d(-102%, 0, 0);
+}
+
+.pj-reveal-overlay.is-opening .pj-reveal-door--right {
+  transform: translate3d(102%, 0, 0);
+}
+
+/* Central gold monogram crest */
+.pj-reveal-crest {
+  position: relative;
+  z-index: 3;
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #3a2413 0%, #1c120b 78%);
+  border: 1.5px solid rgba(232, 194, 118, 0.85);
+  box-shadow:
+    inset 0 0 0 6px rgba(26, 17, 11, 0.72),
+    inset 0 0 0 7px rgba(212, 168, 83, 0.42),
+    0 0 42px rgba(212, 168, 83, 0.35),
+    0 18px 40px rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  transform: scale(0.84);
+  opacity: 0;
+  animation: pjCrestEnter 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: transform 0.62s cubic-bezier(0.55, 0, 0.25, 1), opacity 0.48s ease;
+  will-change: transform, opacity;
+}
+
+.pj-reveal-overlay.is-opening .pj-reveal-crest {
+  transform: scale(1.16) translate3d(0, -14px, 0);
+  opacity: 0;
+}
+
+.pj-reveal-monogram {
+  font-family: "Great Vibes", "Cormorant Garamond", Georgia, serif;
+  font-size: 38px;
+  line-height: 1;
+  color: #fae5be;
+  text-shadow: 0 2px 14px rgba(212, 168, 83, 0.45);
+  letter-spacing: 1px;
+}
+
+.pj-reveal-date {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 8.5px;
+  letter-spacing: 0.22em;
+  color: #d4ab68;
+  margin-top: 2px;
+}
+
+/* Soft center seam light flash */
+.pj-reveal-seam {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%) scaleY(0.2);
+  background: linear-gradient(to bottom, transparent, #fae3b4 50%, transparent);
+  box-shadow: 0 0 28px 6px rgba(243, 215, 168, 0.55);
+  z-index: 2;
+  opacity: 0;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+}
+
+.pj-reveal-overlay.is-seam .pj-reveal-seam {
+  transform: translateX(-50%) scaleY(1);
+  opacity: 1;
+}
+
+.pj-reveal-overlay.is-opening .pj-reveal-seam {
+  opacity: 0;
+}
+
+/* Floating gold sparkles */
+.pj-reveal-spark {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: radial-gradient(circle, #fff3d6 0%, #d9aa52 65%, transparent 100%);
+  box-shadow: 0 0 10px rgba(243, 215, 168, 0.75);
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+  transform: rotate(45deg) scale(0.4);
+  animation: pjSparkFloat var(--dur, 1.5s) cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0s) forwards;
+}
+
+@keyframes pjCrestEnter {
+  0% { opacity: 0; transform: scale(0.76); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pjSparkFloat {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(45deg) scale(0.4); }
+  22% { opacity: 0.95; }
+  100% { opacity: 0; transform: translate3d(var(--dx, 0px), var(--dy, -120px), 0) rotate(225deg) scale(0.15); }
+}
+
+@keyframes pjHeroFadeIn {
+  0% { opacity: 0; filter: blur(4px); }
+  100% { opacity: 1; filter: blur(0); }
+}
+
+.pj-hero-revealed .kolomPertama {
+  animation: pjHeroFadeIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pj-reveal-overlay {
+    display: none !important;
+  }
+  .pj-hero-revealed .kolomPertama {
+    animation: none !important;
+  }
+}
+
+/* === Universal Precision Centering: Gunungan Video + Text (Android, iOS, Tablet & Desktop) === */
+.motionSection {
+  position: relative !important;
+  overflow: hidden !important;
+  min-height: 100svh !important;
+}
+
+.motionSection .elementor-background-video-container {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 0 !important;
+}
+
+.motionSection .elementor-background-video-hosted {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 100% !important;
+  min-height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+  transform: none !important;
+  margin: 0 !important;
+}
+
+/* Lock .kolomPertama mathematically to the exact center of the Gunungan across all screen sizes */
+.motionSection .kolomPertama {
+  --di-frame-w: min(var(--di-w, 100vw), calc(var(--di-h, 100svh) * 0.5625));
+  position: absolute !important;
+  z-index: 2 !important;
+  left: 50% !important;
+  right: auto !important;
+  top: 46% !important;
+  width: calc(var(--di-frame-w) * 0.62) !important;
+  max-width: calc(var(--di-frame-w) * 0.68) !important;
+  transform: translate3d(-50%, -50%, 0) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: calc(var(--di-frame-w) * 0.012) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.motionSection .kolomPertama > .elementor-widget,
+.motionSection .kolomPertama > .elementor-widget .elementor-widget-container {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+.motionSection .kolomPertama .elementor-heading-title {
+  margin: 0 auto !important;
+  padding: 0 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+.motionSection .di-nm-title .elementor-heading-title {
+  font-size: clamp(10px, calc(var(--di-frame-w) * 0.031), 16px) !important;
+  letter-spacing: 0.14em !important;
+}
+
+.motionSection .di-nm-name .elementor-heading-title {
+  font-size: clamp(28px, calc(var(--di-frame-w) * 0.115), 54px) !important;
+  line-height: 1.12 !important;
+}
+
+.motionSection .di-nm-amp .elementor-heading-title {
+  font-size: clamp(20px, calc(var(--di-frame-w) * 0.072), 34px) !important;
+  line-height: 1.0 !important;
+  margin: calc(var(--di-frame-w) * 0.004) auto !important;
+}
+
+.motionSection .di-nm-date .elementor-heading-title {
+  font-size: clamp(11px, calc(var(--di-frame-w) * 0.034), 17px) !important;
+  letter-spacing: 0.2em !important;
+  margin-top: calc(var(--di-frame-w) * 0.018) !important;
+}
+
+.motionSection .kolomPertama .elementor-widget-di-lottie {
+  margin-top: calc(var(--di-frame-w) * 0.028) !important;
+}
+
+.motionSection .kolomPertama .di-lottie-anim,
+.motionSection .kolomPertama .di-lottie-anim svg {
+  width: clamp(24px, calc(var(--di-frame-w) * 0.07), 34px) !important;
+  height: clamp(24px, calc(var(--di-frame-w) * 0.07), 34px) !important;
+  margin: 0 auto !important;
+}
+
+/* === Sharp Uncropped Gunungan Video on Desktop/Tablet + Edge-to-Edge on Mobile === */
+.motionSection {
+  height: 100svh !important;
+  max-height: 100svh !important;
+  min-height: 100svh !important;
+  background-color: #efe2c8 !important;
+  background-image:
+    radial-gradient(ellipse 80% 70% at 50% 50%, rgba(255, 250, 238, 0.72), rgba(226, 206, 170, 0.55) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23a67c3d' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cellipse cx='32' cy='16' rx='11' ry='15'/%3E%3Cellipse cx='32' cy='48' rx='11' ry='15'/%3E%3Cellipse cx='16' cy='32' rx='15' ry='11'/%3E%3Cellipse cx='48' cy='32' rx='15' ry='11'/%3E%3C/g%3E%3C/svg%3E") !important;
+  background-size: 100% 100%, 60px 60px !important;
+}
+
+/* Desktop & Tablet: contain full 9:16 video cleanly — ZERO zoom, ZERO crop, ZERO blur */
+@media (min-width: 600px) {
+  .motionSection .elementor-background-video-hosted {
+    position: relative !important;
+    inset: auto !important;
+    width: auto !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    object-position: 50% 50% !important;
+    box-shadow: 0 0 48px rgba(74, 48, 22, 0.22) !important;
+  }
+}
+
+/* Android & iOS portrait phones: fill screen naturally edge-to-edge */
+@media (max-width: 599px) {
+  .motionSection .elementor-background-video-hosted {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: 50% 50% !important;
+  }
+}
+
+/* Refined proportional text sizing inside the crisp 9:16 Gunungan */
+.motionSection .kolomPertama {
+  --di-frame-w: min(var(--di-w, 100vw), calc(var(--di-h, 100svh) * 0.5625));
+  top: 46% !important;
+  left: 50% !important;
+  width: calc(var(--di-frame-w) * 0.64) !important;
+  max-width: calc(var(--di-frame-w) * 0.7) !important;
+}
+
+.motionSection .di-nm-title .elementor-heading-title {
+  font-size: clamp(10px, calc(var(--di-frame-w) * 0.032), 18px) !important;
+}
+
+.motionSection .di-nm-name .elementor-heading-title {
+  font-size: clamp(30px, calc(var(--di-frame-w) * 0.125), 62px) !important;
+}
+
+.motionSection .di-nm-amp .elementor-heading-title {
+  font-size: clamp(22px, calc(var(--di-frame-w) * 0.082), 40px) !important;
+}
+
+.motionSection .di-nm-date .elementor-heading-title {
+  font-size: clamp(11px, calc(var(--di-frame-w) * 0.036), 19px) !important;
+}
+
+/* === Pro Max Infinite Auto-Scroll Our Gallery === */
+.di-gallery-track.is-autoscrolling {
+  scroll-snap-type: none !important;
+  scroll-behavior: auto !important;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+}
+
+.di-gallery-track.is-autoscrolling .di-gallery-slide {
+  scroll-snap-align: none !important;
+  flex-shrink: 0 !important;
+}
+
+.di-gallery-img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease !important;
+}
+
+.di-gallery-link:hover .di-gallery-img {
+  transform: scale(1.03);
+  border-color: rgba(212, 168, 83, 0.68) !important;
+}
+
+.pj-gallery-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.pj-gallery-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(107, 63, 34, 0.12);
+  border: 1px solid rgba(107, 63, 34, 0.32);
+  color: #5a3417;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pj-gallery-toggle:hover {
+  background: rgba(107, 63, 34, 0.2);
+  border-color: rgba(107, 63, 34, 0.55);
+}
+
+.pj-gallery-toggle:focus-visible {
+  outline: 2px solid #8c622e;
+  outline-offset: 2px;
+}
+
+.pj-gallery-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #9c6b2f;
+  animation: pjGalleryPulse 1.6s ease-in-out infinite;
+}
+
+.pj-gallery-dot.is-paused {
+  animation: none;
+  opacity: 0.4;
+}
+
+@keyframes pjGalleryPulse {
+  0%, 100% { transform: scale(1); opacity: 0.65; }
+  50% { transform: scale(1.3); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pj-gallery-dot { animation: none !important; }
+  .di-gallery-track.is-autoscrolling {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* === Save to Calendar Buttons (Akad Nikah Card) === */
+.pj-cal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.pj-cal-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 15px;
+  border-radius: 999px;
+  font-family: "Poppins", system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.pj-cal-btn--primary {
+  background: linear-gradient(135deg, #865728 0%, #5c3716 100%);
+  color: #fdf6eb !important;
+  border: 1px solid rgba(226, 189, 120, 0.5);
+  box-shadow: 0 4px 12px rgba(74, 43, 18, 0.2);
+}
+
+.pj-cal-btn--ghost {
+  background: rgba(107, 63, 34, 0.08);
+  color: #5a3417 !important;
+  border: 1px solid rgba(107, 63, 34, 0.35);
+}
+
+.pj-cal-btn:hover {
+  transform: translateY(-1px);
+}
+
+.pj-cal-btn:focus-visible {
+  outline: 2px solid #9c6b2f;
+  outline-offset: 2px;
+}
+
+/* === Minimal Floating Bottom Navigation Dock === */
+.pj-bottom-dock {
+  position: fixed;
+  left: 50%;
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  transform: translate3d(-50%, 96px, 0);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 9990;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 5px 6px;
+  max-width: calc(100vw - 88px);
+  border-radius: 999px;
+  background: rgba(28, 18, 11, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 168, 83, 0.42);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+}
+
+.pj-bottom-dock.is-visible {
+  transform: translate3d(-50%, 0, 0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.pj-dock-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 48px;
+  min-height: 44px;
+  padding: 5px 9px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(245, 232, 208, 0.78);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.pj-dock-btn:hover,
+.pj-dock-btn.is-active {
+  color: #fae5be;
+  background: rgba(212, 168, 83, 0.2);
+}
+
+.pj-dock-btn:focus-visible {
+  outline: 2px solid #f3d7a8;
+  outline-offset: 1px;
+}
+
+@media (max-width: 420px) {
+  .pj-bottom-dock {
+    left: 12px;
+    transform: translate3d(0, 96px, 0);
+    max-width: calc(100vw - 74px);
+    padding: 4px;
+  }
+  .pj-bottom-dock.is-visible {
+    transform: translate3d(0, 0, 0);
+  }
+  .pj-dock-btn {
+    min-width: 44px;
+    padding: 5px 6px;
+    font-size: 9px;
+  }
+}
+
+/* Keep bottom footer comfortably clear of floating dock */
+.elementor-2973 .elementor-element.elementor-element-43c40d1 {
+  padding-bottom: calc(108px + env(safe-area-inset-bottom)) !important;
+}
